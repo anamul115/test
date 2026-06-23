@@ -1,0 +1,44 @@
+{
+  "name": "an-it-solution",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node scripts/seed.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "minify:css": "cleancss -o public/assets/css/styles.min.css public/assets/css/styles.css",
+    "minify:js": "terser public/assets/js/main.js -o public/assets/js/main.min.js -c -m",
+    "test": "node scripts/smoke-test.js"
+  },
+  "keywords": [],
+  "author": "AN-IT Solution",
+  "license": "ISC",
+  "description": "Production-ready AN-IT Solution website for Windows VPS deployment",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "csurf": "^1.11.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.10",
+    "sqlite3": "^6.0.1",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "eslint": "^10.4.1",
+    "nodemon": "^3.1.14",
+    "prettier": "^3.8.3",
+    "terser": "^5.48.0"
+  }
+}

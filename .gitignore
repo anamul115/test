@@ -1,0 +1,7 @@
+node_modules/
+.env
+logs/*.log
+uploads/*
+!.gitkeep
+public/assets/css/*.min.css
+public/assets/js/*.min.js
